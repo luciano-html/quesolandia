@@ -276,7 +276,7 @@ tr:hover .rm,tr.on .rm{opacity:1}
 .doc li{margin-bottom:6px}
 .doc ol li::marker{font-weight:700;color:var(--acc)}
 .doc ul li::marker{color:var(--acc)}
-.doc .tip{background:var(--tint);border-left:3px solid var(--acc);padding:10px 14px;border-radius:0 8px 8px 0}
+.doc .tip{background:var(--tint);padding:10px 14px;border-radius:8px}
 .legend{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 20px;margin:4px 0 14px}
 .keygrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;max-width:none}
 .keygrid h3{margin-top:0}
