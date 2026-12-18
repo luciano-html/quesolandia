@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "openpencil": {
+      "type": "stdio",
+      "command": "cmd",
+      "args": [
+        "/c",
+        "openpencil-mcp"
+      ],
+      "env": {}
+    }
+  }
+}
